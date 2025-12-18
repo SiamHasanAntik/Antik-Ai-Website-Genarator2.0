@@ -11,7 +11,7 @@ antik is a modern, fully responsive website built with a powerful tech stack. Th
 
 ## Watch Tutorial on YouTube
 
-Check out the preivew to see how this website was built: [antik Website Tutorial](https://youtu.be/zSz67kLPbZY?si=mVBTTh23pv_roRHQ)
+Check out the preivew to see how this website was built: 
 
 ## Tech Stack
 
@@ -32,7 +32,7 @@ Make sure that you have installed
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/Shreyas-29/antik-website.git
+   git clone https://github.com/SiamHasanAntik/Antik-Ai-Website-Genarator2.0)
    cd antik-website
    ```
 2. Install dependencies:
@@ -46,8 +46,8 @@ Make sure that you have installed
     NEXT_PUBLIC_DOMAIN=localhost:3000
    
     # clerk
-    CLERK_SECRET_KEY=
-    NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
+    CLERK_SECRET_KEY=sk_test_CTNB6hB5PQG8514JUuXCT5iwFYZnnZlQCd58l8jMr4
+    NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_bWVycnktc3RhZy0zMy5jbGVyay5hY2NvdW50cy5kZXYk
     NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
     NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
     NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/
@@ -60,10 +60,10 @@ Make sure that you have installed
 6. Open your browser and navigate to http://localhost:3000 to see the website in action.
 
 ## Assets
-Download all the assets required for this project [here](https://drive.google.com).
+Download all the assets required for this project
 
 ## ☕ Buy Me a Coffee
 If you enjoy using caps.ai, consider supporting my work!  
-[Buy Me a Coffee ☕](https://buymeacoffee.com/shreyas29)
+[Buy Me a Coffee ☕
 
    
